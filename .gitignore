@@ -1,0 +1,35 @@
+# Common
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Environment
+.env
+.env.backup
+.env.production
+
+# Node / Frontend
+node_modules/
+npm-debug.log
+yarn-error.log
+.next/
+build/
+dist/
+.vercel/
+
+# Laravel / Backend
+/vendor/
+/node_modules/
+/public/hot
+/public/storage
+/storage/*.key
+/storage/app/public
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+/storage/framework/views/*
+/storage/logs/*
+.phpunit.result.cache
